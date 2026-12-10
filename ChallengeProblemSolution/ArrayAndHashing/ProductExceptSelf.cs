@@ -6,6 +6,4 @@ public class ProductExceptSelf
     {
         return new int[] { };
     }
-
-
 }
