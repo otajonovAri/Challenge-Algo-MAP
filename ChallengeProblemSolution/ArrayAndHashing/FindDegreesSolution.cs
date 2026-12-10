@@ -8,6 +8,7 @@ public class FindDegreesSolution
         foreach (var item in matrix)
             list.Add(item.Sum());
 
+
         return list.ToArray();
     }
 }
