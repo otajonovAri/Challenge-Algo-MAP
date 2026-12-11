@@ -3,4 +3,7 @@
 public class DeleteNodeSolution
 {
     public void DeleteNode(ListNode head)
+    {
+
+    }
 }
